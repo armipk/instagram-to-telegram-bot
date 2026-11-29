@@ -49,8 +49,8 @@ Designed primarily for **hourly / near-realtime Instagram-to-Telegram syncing**,
 
 1. **Clone the repository & install dependencies:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/insta-to-telegram-bot.git
-   cd insta-to-telegram-bot
+   git clone https://github.com/armipk/instagram-to-telegram-bot.git
+   cd instagram-to-telegram-bot
    pip install -r requirements.txt
    ```
 
