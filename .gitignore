@@ -1,0 +1,26 @@
+# Secrets & runtime state (NEVER commit these to GitHub!)
+.env
+.env.*
+!.env.example
+session.json
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
